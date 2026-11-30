@@ -1,8 +1,7 @@
-import logo from './logo.svg';
 import './App.css';
 import React from 'react';
 
-function App() {
+let App=()=> {
   return (
     <React.Fragment>
       <h2> app component </h2>

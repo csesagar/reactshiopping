@@ -1,4 +1,4 @@
-import mongoose from 'mongoose';
+const mongoose = require("mongoose");
 
 const orderSchema = new mongoose.Schema({
     name : {type : String , required : true},
@@ -18,4 +18,4 @@ const orderSchema = new mongoose.Schema({
 
 
 const OrderTable = mongoose.model('order', orderSchema);
-export default OrderTable;
+module.exports = OrderTable;

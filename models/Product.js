@@ -1,4 +1,4 @@
-import mongoose from 'mongoose';
+const mongoose = require("mongoose");
 
 const productSchema = new mongoose.Schema({
     name : {type : String , required : true},
@@ -12,4 +12,4 @@ const productSchema = new mongoose.Schema({
 }, {timestamps : true});
 
 const ProductTable = mongoose.model('product', productSchema);
-export default ProductTable;
+module.exports = ProductTable;

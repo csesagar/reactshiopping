@@ -1,10 +1,14 @@
 import './App.css';
 import React from 'react';
+import Navbar from './layout/components/navbar/Navbar';
+import {BrowserRouter as Router } from 'react-router-dom';
 
-let App=()=> {
+let App = ()=> {
   return (
     <React.Fragment>
-      <h2> app component </h2>
+       <Router>
+         <Navbar/>
+       </Router>
     </React.Fragment>
   );
 }

@@ -40,12 +40,24 @@ body {
   box-shadow: 0 0 10px #c2a271;
 }
 .landing-page{
-  background: white url("./assets/img/background.jpg") no-repeat scroll center;
-  background-size: cover;
-  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background-color: #000;
+  margin-top: 56px;
+  height: calc(100vh - 56px);
+  height: calc(100dvh - 56px);
   color:  #c2a271;
 }
+.landing-page-video{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .wrapper{
+  position: relative;
+  z-index: 1;
   background-color: rgba(0,0,0,0.8);
   height: 100%;
 }
